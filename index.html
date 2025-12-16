@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saijyothi Digital Marketing Solutions | AI-Powered Solutions</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .hero-pattern {
+            /* Using a deep Navy/Indigo background */
+            background-color: #1e3a8a; /* Indigo-800 for a rich base */
+            /* Using a subtle dark blue-green pattern */
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%232563eb' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .clip-slant {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+        }
+
+        .service-card {
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Orange Hover for Service Icons */
+        .service-icon-wrapper {
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover .service-icon-wrapper {
+            background-color: #ea580c; /* orange-600 */
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo with two-line title and Orange/Green colors -->
+                <div class="flex-shrink-0 flex items-center">
+                    <!-- New SVG Logo: Minimalist Blend of Gada (Hanuman) and Arrow (Rama) - Navy, Saffron, Gold -->
+                    <div class="w-11 h-11 rounded-lg bg-white flex items-center justify-center mr-3 relative shadow-md border border-slate-200">
+                        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Handle (Hanuman's Strength/Navy Blue) -->
+                            <rect x="11" y="6" width="2" height="15" rx="1" fill="#1e3a8a"/> 
+                            
+                            <!-- Arrow Head (Rama's Focus/Gold) -->
+                            <path d="M12 1L20 8H4L12 1Z" fill="#fbbf24"/> 
+                            
+                            <!-- Saffron Accent (Divine Energy) - Connecting the head and handle -->
+                            <circle cx="12" cy="7" r="2" fill="#f97316"/> 
+                        </svg>
+                    </div>
+                    <!-- Two-line text format with new colors -->
+                    <div class="flex flex-col leading-tight">
+                        <span class="font-bold text-xl text-orange-600">Saijyothi</span>
+                        <span class="text-sm font-medium text-green-600 tracking-wider">Digital Marketing Solutions</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-slate-900 hover:text-orange-600 font-bold transition">Home</a>
+                    <a href="#problems" class="text-slate-900 hover:text-orange-600 font-bold transition">Why Us</a>
+                    <a href="#services" class="text-slate-900 hover:text-orange-600 font-bold transition">Services</a>
+                    <a href="#industries" class="text-slate-900 hover:text-orange-600 font-bold transition">Industries</a>
+                    <a href="#contact" class="bg-orange-600 hover:bg-orange-700 text-white px-5 py-2.5 rounded-full font-medium transition shadow-lg shadow-orange-600/30">
+                        Get Free Audit
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-slate-900 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-bold text-slate-900 hover:text-orange-600 hover:bg-slate-50">Home</a>
+                <a href="#problems" class="block px-3 py-2 rounded-md text-base font-bold text-slate-900 hover:text-orange-600 hover:bg-slate-50">Why Us</a>
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-bold text-slate-900 hover:text-orange-600 hover:bg-slate-50">Services</a>
+                <a href="#industries" class="block px-3 py-2 rounded-md text-base font-bold text-slate-900 hover:text-orange-600 hover:bg-slate-50">Industries</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-bold text-orange-600 bg-orange-50">Get Free Audit</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (AIDA: Attention) -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 hero-pattern clip-slant text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-orange-500/20 border border-orange-400/30 text-orange-300 font-semibold text-sm mb-6 animate-pulse">
+                    <i class="fa-solid fa-bolt mr-2"></i> AI-Powered Performance Marketing
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                    Is Your Business <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-lime-300">Invisible</span> to 90% of Your Customers?
+                </h1>
+                <p class="text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
+                    Stop relying on "hope marketing." We use data-driven frameworks to turn invisible brands into market leaders.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#contact" class="bg-orange-600 hover:bg-orange-500 text-white text-lg px-8 py-4 rounded-lg font-bold transition shadow-[0_0_20px_rgba(234,88,12,0.5)] transform hover:scale-105">
+                        Start Growing Today
+                    </a>
+                    <a href="#services" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white text-lg px-8 py-4 rounded-lg font-semibold transition">
+                        Explore Our Solutions
+                    </a>
+                </div>
+                
+                <!-- Trust Badges -->
+                <div class="mt-12 pt-8 border-t border-slate-700/50 flex flex-wrap justify-center items-center gap-8 opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="flex items-center gap-2"><i class="fa-brands fa-google text-2xl"></i> <span class="font-bold">Partner</span></div>
+                    <div class="flex items-center gap-2"><i class="fa-brands fa-meta text-2xl"></i> <span class="font-bold">Ads Certified</span></div>
+                    <div class="flex items-center gap-2"><i class="fa-brands fa-hubspot text-2xl"></i> <span class="font-bold">HubSpot</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PTCF FRAMEWORK SECTION (Problem -> Trouble -> Cause -> Fix) -->
+    <section id="problems" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- The Pain (Problem/Trouble/Cause) -->
+                <div>
+                    <h2 class="text-orange-600 font-bold tracking-wide uppercase text-sm mb-3">The Reality Check</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">Why Most Businesses Fail Online</h3>
+                    
+                    <div class="space-y-8">
+                        <!-- P: Problem -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-red-100 flex items-center justify-center text-red-600 text-xl">
+                                <i class="fa-solid fa-triangle-exclamation"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-slate-900">The Problem: Flat Growth</h4>
+                                <p class="text-slate-600 mt-1">You have a website, but traffic is stagnant. Your phone isn't ringing, and your contact forms are collecting dust.</p>
+                            </div>
+                        </div>
+
+                        <!-- T: Trouble -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center text-orange-600 text-xl">
+                                <i class="fa-solid fa-chart-line-down"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-slate-900">The Trouble: Bleeding Revenue</h4>
+                                <p class="text-slate-600 mt-1">Every day you remain invisible, your competitors are capturing <i>your</i> potential customers. Your ad budget is being wasted on clicks that don't convert.</p>
+                            </div>
+                        </div>
+
+                        <!-- C: Cause -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-green-600 text-xl">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-slate-900">The Cause: Outdated Strategies</h4>
+                                <p class="text-slate-600 mt-1">The digital landscape has changed with AI. Generic "post and pray" strategies from 2020 no longer work in today's algorithm-heavy world.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- The Fix -->
+                <div class="bg-slate-900 rounded-2xl p-8 md:p-10 text-white relative overflow-hidden">
+                    <!-- Orange Color Glow Effect -->
+                    <div class="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 bg-orange-600 rounded-full opacity-20 blur-3xl"></div>
+                    
+                    <!-- Updated Framework Name and Gold Gear Icon -->
+                    <h3 class="text-2xl font-bold mb-6 relative z-10"><i class="fa-solid fa-gear text-amber-400 mr-2"></i> The Saijyothi Growth Engine</h3>
+                    <p class="text-slate-300 mb-8 relative z-10 leading-relaxed">
+                        We don't guess. We use a proprietary 360° Framework that aligns SEO, PPC, and Content into a single revenue-generating machine.
+                    </p>
+                    
+                    <ul class="space-y-4 relative z-10">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-bullseye text-orange-400"></i>
+                            <span>Data-Backed Audience Targeting</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-robot text-orange-400"></i>
+                            <span>AI-Driven Keyword Optimization</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-filter-circle-dollar text-orange-400"></i>
+                            <span>High-Intent Lead Funnels</span>
+                        </li>
+                    </ul>
+
+                    <div class="mt-10 pt-8 border-t border-slate-700 relative z-10">
+                        <p class="text-sm text-slate-400 mb-2">Our average client results (genuine startup metrics):</p>
+                        <div class="flex gap-8">
+                            <div>
+                                <span class="block text-3xl font-bold text-white">200%</span>
+                                <span class="text-xs text-slate-400">Traffic Increase</span>
+                            </div>
+                            <div>
+                                <span class="block text-3xl font-bold text-white">3x</span>
+                                <span class="text-xs text-slate-400">ROI on Ads</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES (The Detailed Solution) -->
+    <section id="services" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Our Core Services</h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">Comprehensive solutions designed to dominate every channel.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- SEO -->
+                <div class="service-card bg-white p-8 rounded-xl border border-slate-100 shadow-sm">
+                    <div class="service-icon-wrapper w-14 h-14 bg-green-50 text-green-600 rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-brands fa-google"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">SEO Dominance</h3>
+                    <p class="text-slate-600 mb-6 text-sm leading-relaxed">Stop hiding on Page 2. We use technical SEO and content clusters to make Google fall in love with your brand.</p>
+                    <a href="#" class="text-orange-600 font-semibold hover:text-orange-800 text-sm flex items-center gap-2">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- PPC -->
+                <div class="service-card bg-white p-8 rounded-xl border border-slate-100 shadow-sm">
+                    <div class="service-icon-wrapper w-14 h-14 bg-green-50 text-green-600 rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-bullhorn"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">PPC & Google Ads</h3>
+                    <p class="text-slate-600 mb-6 text-sm leading-relaxed">Don't burn cash. Our campaigns focus on ROAS (Return on Ad Spend), targeting users ready to buy now.</p>
+                    <a href="#" class="text-orange-600 font-semibold hover:text-orange-800 text-sm flex items-center gap-2">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- SMM -->
+                <div class="service-card bg-white p-8 rounded-xl border border-slate-100 shadow-sm">
+                    <div class="service-icon-wrapper w-14 h-14 bg-green-50 text-green-600 rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-share-nodes"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Social Media Marketing</h3>
+                    <p class="text-slate-600 mb-6 text-sm leading-relaxed">Turn "likes" into revenue. We build engaged communities on Instagram, LinkedIn, and Facebook.</p>
+                    <a href="#" class="text-orange-600 font-semibold hover:text-orange-800 text-sm flex items-center gap-2">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Web Design -->
+                <div class="service-card bg-white p-8 rounded-xl border border-slate-100 shadow-sm">
+                    <div class="service-icon-wrapper w-14 h-14 bg-green-50 text-green-600 rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Web Design & Dev</h3>
+                    <p class="text-slate-600 mb-6 text-sm leading-relaxed">Your website should be your best salesperson. We build fast, mobile-first sites that convert visitors.</p>
+                    <a href="#" class="text-orange-600 font-semibold hover:text-orange-800 text-sm flex items-center gap-2">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Reputation -->
+                <div class="service-card bg-white p-8 rounded-xl border border-slate-100 shadow-sm">
+                    <div class="service-icon-wrapper w-14 h-14 bg-green-50 text-green-600 rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Reputation Management</h3>
+                    <p class="text-slate-600 mb-6 text-sm leading-relaxed">One bad review can kill a sale. We help you build a 5-star reputation that builds instant trust.</p>
+                    <a href="#" class="text-orange-600 font-semibold hover:text-orange-800 text-sm flex items-center gap-2">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Lead Gen -->
+                <div class="service-card bg-white p-8 rounded-xl border border-slate-100 shadow-sm">
+                    <div class="service-icon-wrapper w-14 h-14 bg-green-50 text-green-600 rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-filter"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Lead Generation</h3>
+                    <p class="text-slate-600 mb-6 text-sm leading-relaxed">High-quality B2B and B2C leads delivered directly to your CRM. Fill your sales pipeline.</p>
+                    <a href="#" class="text-orange-600 font-semibold hover:text-orange-800 text-sm flex items-center gap-2">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS / SOCIAL PROOF (AIDA: Desire) -->
+    <section class="py-16 bg-slate-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl font-bold uppercase tracking-wider text-green-200">Shining Moments</h2>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-slate-700/50">
+                <!-- Updated Stat 1: Experience -->
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-extrabold text-orange-400 mb-2">1+</div>
+                    <div class="text-sm md:text-base text-slate-100">Years Experience</div>
+                </div>
+                <!-- Updated Stat 2: Leads Generated -->
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-extrabold text-orange-400 mb-2">3000+</div>
+                    <div class="text-sm md:text-base text-slate-100">Leads Generated</div>
+                </div>
+                <!-- Updated Stat 3: Happy Clients -->
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-extrabold text-orange-400 mb-2">50+</div>
+                    <div class="text-sm md:text-base text-slate-100">Happy Clients</div>
+                </div>
+                <!-- Updated Stat 4: Keywords Ranked -->
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-extrabold text-orange-400 mb-2">1000+</div>
+                    <div class="text-sm md:text-base text-slate-100">Keywords Ranked</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INDUSTRIES -->
+    <section id="industries" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-slate-900 mb-12">Segments We Serve</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                <div class="p-6 rounded-lg bg-slate-50 hover:bg-white hover:shadow-lg transition text-center border border-slate-100 cursor-pointer group">
+                    <i class="fa-solid fa-heart-pulse text-3xl text-slate-400 group-hover:text-red-500 mb-3 transition"></i>
+                    <h4 class="font-semibold text-slate-700">Healthcare</h4>
+                </div>
+                <div class="p-6 rounded-lg bg-slate-50 hover:bg-white hover:shadow-lg transition text-center border border-slate-100 cursor-pointer group">
+                    <i class="fa-solid fa-building text-3xl text-slate-400 group-hover:text-orange-600 mb-3 transition"></i>
+                    <h4 class="font-semibold text-slate-700">Real Estate</h4>
+                </div>
+                <div class="p-6 rounded-lg bg-slate-50 hover:bg-white hover:shadow-lg transition text-center border border-slate-100 cursor-pointer group">
+                    <i class="fa-solid fa-graduation-cap text-3xl text-slate-400 group-hover:text-green-600 mb-3 transition"></i>
+                    <h4 class="font-semibold text-slate-700">Education</h4>
+                </div>
+                <div class="p-6 rounded-lg bg-slate-50 hover:bg-white hover:shadow-lg transition text-center border border-slate-100 cursor-pointer group">
+                    <i class="fa-solid fa-coins text-3xl text-slate-400 group-hover:text-green-800 mb-3 transition"></i>
+                    <h4 class="font-semibold text-slate-700">Fintech</h4>
+                </div>
+                <div class="p-6 rounded-lg bg-slate-50 hover:bg-white hover:shadow-lg transition text-center border border-slate-100 cursor-pointer group">
+                    <i class="fa-solid fa-cart-shopping text-3xl text-slate-400 group-hover:text-purple-600 mb-3 transition"></i>
+                    <h4 class="font-semibold text-slate-700">E-Commerce</h4>
+                </div>
+                <div class="p-6 rounded-lg bg-slate-50 hover:bg-white hover:shadow-lg transition text-center border border-slate-100 cursor-pointer group">
+                    <i class="fa-solid fa-industry text-3xl text-slate-400 group-hover:text-orange-800 mb-3 transition"></i>
+                    <h4 class="font-semibold text-slate-700">Manufacturing</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-slate-900 mb-12">Faces of Satisfaction</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                    <div class="flex text-orange-400 mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 italic mb-6">"If you are looking for the best Digital Marketing Company, you are at the right place. We are a small company with a limited budget, but the team did an amazing job maximizing our ROI. Highly recommended!"</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-slate-200 rounded-full flex items-center justify-center text-slate-500 font-bold mr-3">AK</div>
+                        <div>
+                            <h5 class="font-bold text-slate-900">Akhil Kumar</h5>
+                            <span class="text-xs text-slate-500">Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                    <div class="flex text-orange-400 mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 italic mb-6">"Transformed my restaurant's online presence. Their SEO and Social Media strategies boosted our engagement and sales significantly. A reliable partner for growth."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-slate-200 rounded-full flex items-center justify-center text-slate-500 font-bold mr-3">VM</div>
+                        <div>
+                            <h5 class="font-bold text-slate-900">Visaj Mavani</h5>
+                            <span class="text-xs text-slate-500">Restaurant Owner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / FOOTER (AIDA: Action) -->
+    <section id="contact" class="bg-slate-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <!-- Contact Form -->
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">Ready to Dominate Your Market?</h2>
+                    <p class="text-slate-400 mb-8">Stop guessing. Get a free digital audit and a custom roadmap to double your leads in 90 days.</p>
+                    
+                    <!-- Form structure updated to use method="GET" and include a subject line for better mailto compatibility -->
+                    <form action="mailto:asaijyothi96@gmail.gmail.com?subject=New%20Free%20Audit%20Request%20from%20Website" method="GET" enctype="text/plain" class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <input type="text" name="Name" placeholder="Name" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 text-white" required>
+                            <input type="text" name="Phone" placeholder="Phone" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 text-white" required>
+                        </div>
+                        <input type="email" name="Email" placeholder="Email Address" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 text-white" required>
+                        <select name="Service" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 text-slate-400">
+                            <option>Service Interested In</option>
+                            <option>SEO</option>
+                            <option>PPC Ads</option>
+                            <option>Social Media</option>
+                            <option>Web Design</option>
+                        </select>
+                        <textarea name="Goals" placeholder="Tell us about your goals" rows="4" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 text-white"></textarea>
+                        <button type="submit" class="w-full bg-orange-600 hover:bg-orange-500 text-white font-bold py-4 rounded-lg transition shadow-lg shadow-orange-600/30">
+                            Claim Your Free Audit
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Info -->
+                <div class="space-y-8">
+                    <div class="p-6 bg-slate-800/50 rounded-xl border border-slate-700">
+                        <h3 class="text-xl font-bold text-white mb-4">Contact Info</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <i class="fa-solid fa-location-dot text-orange-500 mt-1"></i>
+                                <span class="text-slate-300">Saijyothi Digital Marketing Solutions<br>Jeedimetla<br>Hyderabad, India</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <i class="fa-solid fa-phone text-orange-500"></i>
+                                <span class="text-slate-300">8885907502</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <i class="fa-solid fa-envelope text-orange-500"></i>
+                                <span class="text-slate-300">asaijyothi96@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-6 bg-slate-800/50 rounded-xl border border-slate-700">
+                        <h3 class="text-xl font-bold text-white mb-4">Connect With Us</h3>
+                        <div class="flex gap-4">
+                            <!-- Facebook Link -->
+                            <a href="https://www.facebook.com/saijyothi.ambati.90/" target="_blank" class="w-10 h-10 rounded-full bg-slate-700 flex items-center justify-center hover:bg-orange-600 transition"><i class="fa-brands fa-facebook-f"></i></a>
+                            <!-- Twitter/X Link -->
+                            <a href="#" class="w-10 h-10 rounded-full bg-slate-700 flex items-center justify-center hover:bg-green-400 transition"><i class="fa-brands fa-twitter"></i></a>
+                            <!-- LinkedIn Link -->
+                            <a href="https://www.linkedin.com/in/sai-jyothi-a-3568521b8/" target="_blank" class="w-10 h-10 rounded-full bg-slate-700 flex items-center justify-center hover:bg-orange-700 transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <!-- Instagram Link -->
+                            <a href="https://www.instagram.com/saijyothi_digital/" target="_blank" class="w-10 h-10 rounded-full bg-slate-700 flex items-center justify-center hover:bg-green-600 transition"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-20 pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+                &copy; 2024 Saijyothi Digital Marketing Solutions. All rights reserved.
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                menu.classList.add('hidden'); // Close mobile menu on click
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
